@@ -1,0 +1,42 @@
+<svg width="1200" height="260" viewBox="0 0 1200 260" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1200" y2="260" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#09090b"/>
+      <stop offset="55%" stop-color="#111116"/>
+      <stop offset="100%" stop-color="#181014"/>
+    </linearGradient>
+    <linearGradient id="accent" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0%" stop-color="#ef4444"/>
+      <stop offset="50%" stop-color="#f59e0b"/>
+      <stop offset="100%" stop-color="#ef4444" stop-opacity="0"/>
+    </linearGradient>
+    <radialGradient id="glow" cx="0.88" cy="0.28" r="0.55">
+      <stop offset="0%" stop-color="#ef4444" stop-opacity="0.24"/>
+      <stop offset="60%" stop-color="#f59e0b" stop-opacity="0.06"/>
+      <stop offset="100%" stop-color="#09090b" stop-opacity="0"/>
+    </radialGradient>
+    <pattern id="grid" width="36" height="36" patternUnits="userSpaceOnUse">
+      <path d="M 36 0 L 0 0 0 36" fill="none" stroke="#ffffff" stroke-opacity="0.035" stroke-width="1"/>
+    </pattern>
+  </defs>
+
+  <rect width="1200" height="260" rx="18" fill="url(#bg)"/>
+  <rect width="1200" height="260" rx="18" fill="url(#grid)"/>
+  <rect width="1200" height="260" rx="18" fill="url(#glow)"/>
+  <rect x="0.75" y="0.75" width="1198.5" height="258.5" rx="17.25" stroke="#27272f" stroke-width="1.5"/>
+
+  <rect x="64" y="54" width="212" height="28" rx="14" fill="#18181f" stroke="#2f2f3b" stroke-width="1"/>
+  <circle cx="82" cy="68" r="4" fill="#22c55e"/>
+  <text x="95" y="72.5" font-family="ui-sans-serif, system-ui, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="11.5" font-weight="600" letter-spacing="1.6" fill="#d4d4dc">FOUNDER &amp; CEO  |  VANCROFT</text>
+
+  <text x="64" y="138" font-family="ui-sans-serif, system-ui, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="54" font-weight="800" letter-spacing="-1.2" fill="#fafafa">Wasi Khalid</text>
+
+  <rect x="64" y="156" width="320" height="3" rx="1.5" fill="url(#accent)"/>
+
+  <text x="64" y="190" font-family="ui-sans-serif, system-ui, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="18.5" font-weight="400" fill="#a1a1aa">Local-first AI products, computer vision pipelines &amp; cross-platform desktop software.</text>
+
+  <g transform="translate(918, 162)">
+    <rect width="218" height="44" rx="10" fill="#14141a" stroke="#2d2d37" stroke-width="1"/>
+    <text x="109" y="27" text-anchor="middle" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="12.5" font-weight="600" fill="#e4e4e7">480+ commits / year</text>
+  </g>
+</svg>
