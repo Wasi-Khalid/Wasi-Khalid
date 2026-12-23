@@ -33,6 +33,14 @@ Most products do not fail on the idea. They stall before launch. Two years ago I
 
 <br />
 
+### System Architecture
+
+<p align="center">
+  <img src="./assets/architecture.svg" alt="Vancroft Reference Production System Architecture" width="100%" />
+</p>
+
+<br />
+
 ### How I Ship
 
 <p align="center">
@@ -48,21 +56,27 @@ Most products do not fail on the idea. They stall before launch. Two years ago I
 
 ### Flagship Products & Open Source
 
+<p>
+  <a href="https://github.com/Wasi-Khalid/ClipHell/actions/workflows/tests.yml"><img src="https://github.com/Wasi-Khalid/ClipHell/actions/workflows/tests.yml/badge.svg" alt="ClipHell CI Tests" /></a>
+  <a href="https://github.com/Wasi-Khalid/ClipHell/releases"><img src="https://img.shields.io/badge/ClipHell-v1.0.0-e11d48?style=flat&logo=github&logoColor=white" alt="ClipHell Release" /></a>
+  <img src="https://img.shields.io/badge/Automated_Tests-78_passing-10b981?style=flat&logo=pytest&logoColor=white" alt="78 Passing Tests" />
+</p>
+
 <table>
   <tr>
     <td width="33%" valign="top">
       <a href="https://github.com/Wasi-Khalid/ClipHell"><strong>ClipHell</strong></a> <sub><code>by Vancroft</code></sub><br /><br />
-      Local-first AI video clipper for macOS & Windows. Smart webcam reframing, kinetic captions, hype peaks, Shorts thumbnails, and multi-track audio trim.<br /><br />
-      <sub><code>Python · Desktop · FFmpeg · Whisper</code></sub>
+      Local-first AI video clipper for macOS & Windows. Hybrid Whisper transcription with auto CUDA 12 DLL fallback, OpenCV speaker tracking, kinetic ASS captions, hype-peak scoring, multi-track OBS audio trim, and `-14 LUFS` loudness normalization.<br /><br />
+      <sub><code>Python · Desktop · FFmpeg · CUDA · 78 Tests</code></sub>
     </td>
     <td width="33%" valign="top">
       <a href="https://github.com/Wasi-Khalid/Traffic-Analyzer-Yolo"><strong>Traffic Analyzer YOLO</strong></a><br /><br />
-      Real-time computer vision pipeline for vehicle detection, tracking, and traffic density analysis built with YOLO and OpenCV.<br /><br />
-      <sub><code>Python · YOLO · OpenCV</code></sub>
+      Real-time computer vision pipeline for vehicle detection, multi-object tracking, and traffic density analytics engineered with YOLO and OpenCV.<br /><br />
+      <sub><code>Python · YOLO · OpenCV · Vision</code></sub>
     </td>
     <td width="33%" valign="top">
       <a href="https://github.com/Wasi-Khalid/audio-pdf"><strong>audio-pdf</strong></a><br /><br />
-      Lightweight Python utility that converts PDF documents into clean, listenable spoken audio for fast offline consumption.<br /><br />
+      Lightweight Python utility that parses PDF documents and converts them into clean, listenable spoken audio for fast offline consumption.<br /><br />
       <sub><code>Python · Automation · Audio</code></sub>
     </td>
   </tr>

@@ -1,0 +1,65 @@
+<svg width="1200" height="292" viewBox="0 0 1200 292" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <defs>
+    <pattern id="archGrid" width="32" height="32" patternUnits="userSpaceOnUse">
+      <path d="M 32 0 L 0 0 0 32" fill="none" stroke="#27272a" stroke-width="0.5" stroke-opacity="0.35"/>
+    </pattern>
+  </defs>
+
+  <rect x="0.5" y="0.5" width="1199" height="291" rx="14" fill="#09090b" stroke="#27272a"/>
+  <rect x="1" y="1" width="1198" height="290" rx="13.5" fill="url(#archGrid)"/>
+
+  <text x="32" y="34" fill="#71717a" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="11" font-weight="700" letter-spacing="1.6">REFERENCE SYSTEM ARCHITECTURE  |  PROTOTYPE TO PRODUCTION</text>
+  <rect x="1032" y="18" width="136" height="22" rx="11" fill="#18181b" stroke="#27272a"/>
+  <circle cx="1046" cy="29" r="3.5" fill="#10b981"/>
+  <text x="1057" y="33" fill="#a7f3d0" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="9.5" font-weight="700">HARDENED DESIGN</text>
+
+  <rect x="32" y="58" width="244" height="156" rx="10" fill="#111115" stroke="#27272a"/>
+  <rect x="32" y="58" width="244" height="4" rx="2" fill="#e11d48"/>
+  <text x="50" y="86" fill="#e11d48" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="10.5" font-weight="700" letter-spacing="1.2">01 · INGRESS &amp; CLIENTS</text>
+  <rect x="50" y="102" width="208" height="28" rx="6" fill="#18181b" stroke="#27272a"/>
+  <text x="64" y="120" fill="#e4e4e7" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="11">Next.js Web &amp; Desktop UI</text>
+  <rect x="50" y="138" width="208" height="28" rx="6" fill="#18181b" stroke="#27272a"/>
+  <text x="64" y="156" fill="#e4e4e7" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="11">WhatsApp Cloud Webhooks</text>
+  <rect x="50" y="174" width="208" height="28" rx="6" fill="#18181b" stroke="#27272a"/>
+  <text x="64" y="192" fill="#e4e4e7" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="11">REST / OpenAI-Compat API</text>
+
+  <path d="M 282 136 L 310 136 M 304 130 L 310 136 L 304 142" stroke="#52525b" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/>
+
+  <rect x="316" y="58" width="268" height="156" rx="10" fill="#111115" stroke="#27272a"/>
+  <rect x="316" y="58" width="268" height="4" rx="2" fill="#f59e0b"/>
+  <text x="334" y="86" fill="#f59e0b" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="10.5" font-weight="700" letter-spacing="1.2">02 · GATEWAY &amp; POLICY</text>
+  <rect x="334" y="102" width="232" height="28" rx="6" fill="#18181b" stroke="#27272a"/>
+  <text x="348" y="120" fill="#e4e4e7" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="11">Auth · Origin &amp; Rate Limits</text>
+  <rect x="334" y="138" width="232" height="28" rx="6" fill="#18181b" stroke="#27272a"/>
+  <text x="348" y="156" fill="#e4e4e7" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="11">AI Firewall · DLP · Audit Log</text>
+  <rect x="334" y="174" width="232" height="28" rx="6" fill="#18181b" stroke="#27272a"/>
+  <text x="348" y="192" fill="#e4e4e7" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="11">FastAPI &amp; Django Core Services</text>
+
+  <path d="M 590 136 L 618 136 M 612 130 L 618 136 L 612 142" stroke="#52525b" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/>
+
+  <rect x="624" y="58" width="276" height="156" rx="10" fill="#111115" stroke="#27272a"/>
+  <rect x="624" y="58" width="276" height="4" rx="2" fill="#38bdf8"/>
+  <text x="642" y="86" fill="#38bdf8" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="10.5" font-weight="700" letter-spacing="1.2">03 · ASYNC WORKERS &amp; AI</text>
+  <rect x="642" y="102" width="240" height="28" rx="6" fill="#18181b" stroke="#27272a"/>
+  <text x="656" y="120" fill="#e4e4e7" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="11">Queued Jobs &amp; Retry Backoff</text>
+  <rect x="642" y="138" width="240" height="28" rx="6" fill="#18181b" stroke="#27272a"/>
+  <text x="656" y="156" fill="#e4e4e7" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="11">Whisper · Ollama · CV · FFmpeg</text>
+  <rect x="642" y="174" width="240" height="28" rx="6" fill="#18181b" stroke="#27272a"/>
+  <text x="656" y="192" fill="#e4e4e7" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="11">RAG Retrieval &amp; Sub-200ms Cache</text>
+
+  <path d="M 906 136 L 934 136 M 928 130 L 934 136 L 928 142" stroke="#52525b" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/>
+
+  <rect x="940" y="58" width="228" height="156" rx="10" fill="#111115" stroke="#27272a"/>
+  <rect x="940" y="58" width="228" height="4" rx="2" fill="#10b981"/>
+  <text x="958" y="86" fill="#10b981" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="10.5" font-weight="700" letter-spacing="1.2">04 · STATE &amp; OPS</text>
+  <rect x="958" y="102" width="192" height="28" rx="6" fill="#18181b" stroke="#27272a"/>
+  <text x="972" y="120" fill="#e4e4e7" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="11">PostgreSQL · Atomic Writes</text>
+  <rect x="958" y="138" width="192" height="28" rx="6" fill="#18181b" stroke="#27272a"/>
+  <text x="972" y="156" fill="#e4e4e7" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="11">Redis Cache &amp; Pub/Sub</text>
+  <rect x="958" y="174" width="192" height="28" rx="6" fill="#18181b" stroke="#27272a"/>
+  <text x="972" y="192" fill="#e4e4e7" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="11">Docker · CI Tests · Alerts</text>
+
+  <rect x="32" y="232" width="1136" height="38" rx="8" fill="#0f0f13" stroke="#27272a"/>
+  <text x="52" y="255" fill="#71717a" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="10.5" font-weight="700" letter-spacing="1">RELIABILITY LAYER</text>
+  <text x="200" y="255" fill="#d4d4d8" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="11">Automated CI (Linux &amp; Windows)   ·   Graceful Cancellation   ·   Structured Health Checks   ·   Zero 3am Surprises</text>
+</svg>
