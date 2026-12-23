@@ -1,119 +1,119 @@
-<div align="center">
-  <img src="./assets/banner.svg" alt="Wasi Khalid | Founder & CEO at Vancroft" width="100%" />
-</div>
-
-<br/>
-
-<div align="center">
-  <a href="https://github.com/Wasi-Khalid">
-    <img src="https://img.shields.io/badge/COMPANY-VANCROFT-111116?style=for-the-badge&labelColor=ef4444" alt="Vancroft" />
-  </a>
-  <a href="https://github.com/Wasi-Khalid/ClipHell">
-    <img src="https://img.shields.io/badge/FLAGSHIP-CLIPHELL-111116?style=for-the-badge&labelColor=f59e0b" alt="ClipHell" />
-  </a>
-  <a href="https://github.com/Wasi-Khalid?tab=repositories">
-    <img src="https://img.shields.io/badge/FOCUS-LOCAL--FIRST%20AI-111116?style=for-the-badge&labelColor=22c55e" alt="Local-First AI" />
-  </a>
-</div>
-
-<br/>
-
-### About
-
-I lead **Vancroft**, turning complex AI and media engineering problems into fast, reliable software built for real hardware. My focus spans product strategy, applied AI systems, and shipping production apps end to end across macOS, Windows, and backend APIs.
-
-<br/>
-
-### Tech Stack
-
-<p>
-  <img src="https://img.shields.io/badge/Python-141418?style=for-the-badge&logo=python&logoColor=FFD43B" alt="Python" />
-  <img src="https://img.shields.io/badge/FastAPI-141418?style=for-the-badge&logo=fastapi&logoColor=009688" alt="FastAPI" />
-  <img src="https://img.shields.io/badge/Ollama-141418?style=for-the-badge&logo=ollama&logoColor=FFFFFF" alt="Ollama" />
-  <img src="https://img.shields.io/badge/OpenCV-141418?style=for-the-badge&logo=opencv&logoColor=5C3EE8" alt="OpenCV" />
-  <img src="https://img.shields.io/badge/YOLO-141418?style=for-the-badge&logo=yolo&logoColor=00FFFF" alt="YOLO" />
-  <img src="https://img.shields.io/badge/Whisper-141418?style=for-the-badge&logo=openai&logoColor=10A37F" alt="Whisper" />
-</p>
-<p>
-  <img src="https://img.shields.io/badge/FFmpeg-141418?style=for-the-badge&logo=ffmpeg&logoColor=007808" alt="FFmpeg" />
-  <img src="https://img.shields.io/badge/NumPy-141418?style=for-the-badge&logo=numpy&logoColor=4DABCF" alt="NumPy" />
-  <img src="https://img.shields.io/badge/Pydantic-141418?style=for-the-badge&logo=pydantic&logoColor=E92063" alt="Pydantic" />
-  <img src="https://img.shields.io/badge/GitHub%20Actions-141418?style=for-the-badge&logo=githubactions&logoColor=2088FF" alt="GitHub Actions" />
-  <img src="https://img.shields.io/badge/pytest-141418?style=for-the-badge&logo=pytest&logoColor=0A9EDC" alt="pytest" />
-  <img src="https://img.shields.io/badge/macOS%20%26%20Windows-141418?style=for-the-badge&logo=apple&logoColor=FFFFFF" alt="macOS and Windows" />
+<p align="center">
+  <img src="./assets/banner.svg" alt="Wasi Khalid, Founder and Lead Architect at Vancroft" width="100%" />
 </p>
 
-<br/>
+<p align="center">
+  <a href="https://calendly.com/vancroft/30min"><img src="https://img.shields.io/badge/Book_Diagnostic_Call-e11d48?style=for-the-badge&logo=calendly&logoColor=white" alt="Book Diagnostic Call" /></a>
+  <a href="https://www.vancroft.co"><img src="https://img.shields.io/badge/vancroft.co-18181b?style=for-the-badge&logo=vercel&logoColor=white" alt="Vancroft Website" /></a>
+  <a href="https://www.vancroft.co/case-studies"><img src="https://img.shields.io/badge/Case_Studies-18181b?style=for-the-badge&logo=read-the-docs&logoColor=white" alt="Case Studies" /></a>
+  <a href="mailto:contact@vancroft.co"><img src="https://img.shields.io/badge/contact@vancroft.co-18181b?style=for-the-badge&logo=gmail&logoColor=white" alt="Email Vancroft" /></a>
+</p>
 
-### Featured Work
+<br />
+
+### Why I Built Vancroft
+
+Most products do not fail on the idea. They stall before launch. Two years ago I started **[Vancroft](https://www.vancroft.co)** with one laptop and four months of rent. Today I personally oversee every product we ship as **Founder & Lead Architect**, backed by a four-person engineering team across the US, UK, and Europe.
+
+<p align="center">
+  <img src="./assets/impact.svg" alt="Vancroft Production Impact Metrics" width="100%" />
+</p>
+
+<br />
+
+### Production Case Studies
+
+| System | Broke | Built | Result |
+| :--- | :--- | :--- | :--- |
+| **[Aidome](https://www.vancroft.co/case-studies#aidome)**<br /><sub>`01 · AI GOVERNANCE`</sub><br /><sub>`Next.js · Django · Redis · Docker`</sub> | Unapproved AI tools with no audit trail or policy rules. | On-prem OpenAI-compatible gateway, firewall, and DLP layer. | **400+ models governed** with same-day Docker rollout. |
+| **Shiran**<br /><sub>`02 · WHATSAPP AI`</sub><br /><sub>`Next.js · FastAPI · Redis · WhatsApp API`</sub> | Slow document search stalling live customer support chats. | FastAPI retrieval pipeline, Redis cache, and WhatsApp Cloud API. | **Sub-200ms replies** and **60% fewer** manual support tickets. |
+| **SafeHorizon**<br /><sub>`03 · EDTECH`</sub><br /><sub>`Next.js · Django · PostgreSQL`</sub> | Crashing MVP pipeline taking 40+ hours per course build. | Queued Django + Next.js pipeline for text, audio, and visuals. | Course build cut **60% (<16h)** serving **10,000+ learners**. |
+
+<p align="right"><a href="https://www.vancroft.co/case-studies#archive">View all 46 builds →</a></p>
+
+<br />
+
+### How I Ship
+
+<p align="center">
+  <img src="./assets/process.svg" alt="Vancroft 4 Step Delivery Process" width="100%" />
+</p>
+
+| Engagement | Scope | Guarantee |
+| :--- | :--- | :--- |
+| **Product Audit** · `$2K to $4K` · `1 to 2 wks` | Full codebase review, isolate what is slowing things down or breaking, step-by-step launch plan. | Free if fewer than three concrete launch blockers are surfaced. |
+| **Launch Sprint** · `$10K to $30K` · `30 to 60d` | Rebuild, harden, and ship end-to-end with active monitoring and 30 days of post-launch support. | Fixed price locked in 48 hours. Weekly working demos. |
+
+<br />
+
+### Flagship Products & Open Source
 
 <table>
   <tr>
-    <td width="50%" valign="top">
-      <a href="https://github.com/Wasi-Khalid/ClipHell"><b>ClipHell</b></a>
-      <img align="right" src="https://img.shields.io/badge/FLAGSHIP-ef4444?style=flat-square" alt="Flagship" />
-      <br/><br/>
-      Local-first AI video clipper for macOS &amp; Windows by Vancroft. Smart webcam &amp; PiP detection, centered gameplay framing, kinetic captions, audio hype peaks, Shorts thumbnails, multi-track OBS trimming, cached re-runs, and YouTube upload.
-      <br/><br/>
-      <img src="https://img.shields.io/badge/Python-1c1c24?style=flat-square&logo=python&logoColor=FFD43B" />
-      <img src="https://img.shields.io/badge/FastAPI-1c1c24?style=flat-square&logo=fastapi&logoColor=009688" />
-      <img src="https://img.shields.io/badge/FFmpeg-1c1c24?style=flat-square&logo=ffmpeg&logoColor=007808" />
-      <img src="https://img.shields.io/badge/Ollama-1c1c24?style=flat-square&logo=ollama&logoColor=FFFFFF" />
+    <td width="33%" valign="top">
+      <a href="https://github.com/Wasi-Khalid/ClipHell"><strong>ClipHell</strong></a> <sub><code>by Vancroft</code></sub><br /><br />
+      Local-first AI video clipper for macOS & Windows. Smart webcam reframing, kinetic captions, hype peaks, Shorts thumbnails, and multi-track audio trim.<br /><br />
+      <sub><code>Python · Desktop · FFmpeg · Whisper</code></sub>
     </td>
-    <td width="50%" valign="top">
-      <a href="https://github.com/Wasi-Khalid/Traffic-Analyzer-Yolo"><b>Traffic-Analyzer-Yolo</b></a>
-      <img align="right" src="https://img.shields.io/badge/VISION-3b82f6?style=flat-square" alt="Vision" />
-      <br/><br/>
-      Real-time vehicle detection and traffic analysis pipeline built with YOLO and OpenCV for extracting insights from video streams.
-      <br/><br/>
-      <img src="https://img.shields.io/badge/Python-1c1c24?style=flat-square&logo=python&logoColor=FFD43B" />
-      <img src="https://img.shields.io/badge/OpenCV-1c1c24?style=flat-square&logo=opencv&logoColor=5C3EE8" />
-      <img src="https://img.shields.io/badge/YOLO-1c1c24?style=flat-square&logo=yolo&logoColor=00FFFF" />
+    <td width="33%" valign="top">
+      <a href="https://github.com/Wasi-Khalid/Traffic-Analyzer-Yolo"><strong>Traffic Analyzer YOLO</strong></a><br /><br />
+      Real-time computer vision pipeline for vehicle detection, tracking, and traffic density analysis built with YOLO and OpenCV.<br /><br />
+      <sub><code>Python · YOLO · OpenCV</code></sub>
     </td>
-  </tr>
-  <tr>
-    <td width="50%" valign="top">
-      <a href="https://github.com/Wasi-Khalid/audio-pdf"><b>audio-pdf</b></a>
-      <img align="right" src="https://img.shields.io/badge/UTILITY-22c55e?style=flat-square" alt="Utility" />
-      <br/><br/>
-      Lightweight Python utility that converts PDF documents into spoken audio for hands-free listening and accessibility.
-      <br/><br/>
-      <img src="https://img.shields.io/badge/Python-1c1c24?style=flat-square&logo=python&logoColor=FFD43B" />
-      <img src="https://img.shields.io/badge/Audio-1c1c24?style=flat-square" />
-    </td>
-    <td width="50%" valign="top">
-      <b>Vancroft SaaS</b>
-      <img align="right" src="https://img.shields.io/badge/PRIVATE-f59e0b?style=flat-square" alt="Private" />
-      <br/><br/>
-      Internal web and SaaS infrastructure powering upcoming Vancroft products and client deployments.
-      <br/><br/>
-      <img src="https://img.shields.io/badge/Status-In%20Development-1c1c24?style=flat-square" />
+    <td width="33%" valign="top">
+      <a href="https://github.com/Wasi-Khalid/audio-pdf"><strong>audio-pdf</strong></a><br /><br />
+      Lightweight Python utility that converts PDF documents into clean, listenable spoken audio for fast offline consumption.<br /><br />
+      <sub><code>Python · Automation · Audio</code></sub>
     </td>
   </tr>
 </table>
 
-<br/>
+<br />
 
-### Activity
+### Client Feedback
 
-<div align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=Wasi-Khalid&show_icons=true&hide_border=true&bg_color=0d1117&title_color=fafafa&icon_color=ef4444&text_color=d4d4d8" height="160" alt="GitHub Stats" />
-  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=Wasi-Khalid&layout=compact&hide_border=true&bg_color=0d1117&title_color=fafafa&text_color=d4d4d8" height="160" alt="Top Languages" />
-</div>
+> "Very easy to communicate my requirements, Wasi understood fast what we needed to do and finished the work in time."
+>
+> **Panos Stylianou** · Product Lead, UK
 
-<div align="center">
-  <img src="https://streak-stats.demolab.com?user=Wasi-Khalid&hide_border=true&background=0d1117&stroke=27272f&ring=ef4444&fire=f59e0b&currStreakLabel=fafafa&sideLabels=d4d4d8&currStreakNum=fafafa&sideNums=fafafa&dates=71717a" height="155" alt="GitHub Streak" />
-</div>
+<br />
 
-<br/>
+### Core Stack
 
-<div align="center">
-  <h3>Let's Build Something Real</h3>
-  <p>Open to strategic partnerships, custom AI product builds, and engineering collaborations through <b>Vancroft</b>.</p>
-  <a href="https://github.com/Wasi-Khalid">
-    <img src="https://img.shields.io/badge/GitHub-Wasi--Khalid-141418?style=for-the-badge&logo=github&logoColor=white" alt="GitHub" />
-  </a>
-  <a href="https://github.com/Wasi-Khalid/ClipHell/releases">
-    <img src="https://img.shields.io/badge/Latest%20Release-ClipHell%20v1.0.0-ef4444?style=for-the-badge&logo=rocket&logoColor=white" alt="ClipHell v1.0.0" />
-  </a>
-</div>
+<p>
+  <img src="https://img.shields.io/badge/Python-111115?style=flat-square&logo=python&logoColor=fafafa" alt="Python" />
+  <img src="https://img.shields.io/badge/Django-111115?style=flat-square&logo=django&logoColor=fafafa" alt="Django" />
+  <img src="https://img.shields.io/badge/FastAPI-111115?style=flat-square&logo=fastapi&logoColor=10b981" alt="FastAPI" />
+  <img src="https://img.shields.io/badge/Next.js-111115?style=flat-square&logo=nextdotjs&logoColor=fafafa" alt="Next.js" />
+  <img src="https://img.shields.io/badge/Redis-111115?style=flat-square&logo=redis&logoColor=e11d48" alt="Redis" />
+  <img src="https://img.shields.io/badge/PostgreSQL-111115?style=flat-square&logo=postgresql&logoColor=38bdf8" alt="PostgreSQL" />
+  <img src="https://img.shields.io/badge/Docker-111115?style=flat-square&logo=docker&logoColor=38bdf8" alt="Docker" />
+  <img src="https://img.shields.io/badge/OpenCV-111115?style=flat-square&logo=opencv&logoColor=fafafa" alt="OpenCV" />
+  <img src="https://img.shields.io/badge/YOLO-111115?style=flat-square&logo=yolo&logoColor=f59e0b" alt="YOLO" />
+  <img src="https://img.shields.io/badge/Whisper-111115?style=flat-square&logo=openai&logoColor=fafafa" alt="Whisper" />
+  <img src="https://img.shields.io/badge/Ollama-111115?style=flat-square&logo=ollama&logoColor=fafafa" alt="Ollama" />
+  <img src="https://img.shields.io/badge/FFmpeg-111115?style=flat-square&logo=ffmpeg&logoColor=10b981" alt="FFmpeg" />
+  <img src="https://img.shields.io/badge/WhatsApp_API-111115?style=flat-square&logo=whatsapp&logoColor=10b981" alt="WhatsApp API" />
+</p>
+
+<br />
+
+### Start With a 20-Minute Call
+
+If your MVP works in a demo but breaks under real users, or has been stuck at "95% done" for months, start directly with me. Fixed-price proposal within 48 hours if aligned.
+
+<p>
+  <a href="https://calendly.com/vancroft/30min"><strong>Book a 20-minute diagnostic call →</strong></a>
+  &nbsp;·&nbsp;
+  <a href="https://www.vancroft.co/about">About</a>
+  &nbsp;·&nbsp;
+  <a href="https://www.vancroft.co/#process">Process</a>
+  &nbsp;·&nbsp;
+  <a href="https://www.vancroft.co/#offers">Pricing</a>
+  &nbsp;·&nbsp;
+  <a href="https://www.vancroft.co/contact">Contact</a>
+  &nbsp;·&nbsp;
+  <a href="mailto:contact@vancroft.co">contact@vancroft.co</a>
+</p>
+
+<sub>Vancroft · Systems That Ship · © 2026 Vancroft</sub>

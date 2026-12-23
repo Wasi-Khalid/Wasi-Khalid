@@ -1,42 +1,66 @@
-<svg width="1200" height="260" viewBox="0 0 1200 260" fill="none" xmlns="http://www.w3.org/2000/svg">
+<svg width="1200" height="320" viewBox="0 0 1200 320" fill="none" xmlns="http://www.w3.org/2000/svg">
   <defs>
-    <linearGradient id="bg" x1="0" y1="0" x2="1200" y2="260" gradientUnits="userSpaceOnUse">
+    <linearGradient id="bg" x1="0" y1="0" x2="1200" y2="320" gradientUnits="userSpaceOnUse">
       <stop offset="0%" stop-color="#09090b"/>
-      <stop offset="55%" stop-color="#111116"/>
-      <stop offset="100%" stop-color="#181014"/>
+      <stop offset="60%" stop-color="#0c0c10"/>
+      <stop offset="100%" stop-color="#111116"/>
     </linearGradient>
-    <linearGradient id="accent" x1="0" y1="0" x2="1" y2="0">
-      <stop offset="0%" stop-color="#ef4444"/>
-      <stop offset="50%" stop-color="#f59e0b"/>
-      <stop offset="100%" stop-color="#ef4444" stop-opacity="0"/>
-    </linearGradient>
-    <radialGradient id="glow" cx="0.88" cy="0.28" r="0.55">
-      <stop offset="0%" stop-color="#ef4444" stop-opacity="0.24"/>
-      <stop offset="60%" stop-color="#f59e0b" stop-opacity="0.06"/>
-      <stop offset="100%" stop-color="#09090b" stop-opacity="0"/>
+    <radialGradient id="glowCrimson" cx="0" cy="0" r="1" gradientUnits="userSpaceOnUse" gradientTransform="translate(1030 80) rotate(135) scale(420 260)">
+      <stop offset="0%" stop-color="#e11d48" stop-opacity="0.18"/>
+      <stop offset="100%" stop-color="#e11d48" stop-opacity="0"/>
     </radialGradient>
-    <pattern id="grid" width="36" height="36" patternUnits="userSpaceOnUse">
-      <path d="M 36 0 L 0 0 0 36" fill="none" stroke="#ffffff" stroke-opacity="0.035" stroke-width="1"/>
+    <radialGradient id="glowAmber" cx="0" cy="0" r="1" gradientUnits="userSpaceOnUse" gradientTransform="translate(180 280) rotate(-15) scale(380 200)">
+      <stop offset="0%" stop-color="#f59e0b" stop-opacity="0.10"/>
+      <stop offset="100%" stop-color="#f59e0b" stop-opacity="0"/>
+    </radialGradient>
+    <pattern id="grid" width="40" height="40" patternUnits="userSpaceOnUse">
+      <path d="M 40 0 L 0 0 0 40" fill="none" stroke="#27272a" stroke-width="0.6" stroke-opacity="0.45"/>
     </pattern>
   </defs>
 
-  <rect width="1200" height="260" rx="18" fill="url(#bg)"/>
-  <rect width="1200" height="260" rx="18" fill="url(#grid)"/>
-  <rect width="1200" height="260" rx="18" fill="url(#glow)"/>
-  <rect x="0.75" y="0.75" width="1198.5" height="258.5" rx="17.25" stroke="#27272f" stroke-width="1.5"/>
+  <rect x="0.5" y="0.5" width="1199" height="319" rx="16" fill="url(#bg)" stroke="#27272a"/>
+  <rect x="1" y="1" width="1198" height="318" rx="15.5" fill="url(#grid)"/>
+  <rect x="1" y="1" width="1198" height="318" rx="15.5" fill="url(#glowCrimson)"/>
+  <rect x="1" y="1" width="1198" height="318" rx="15.5" fill="url(#glowAmber)"/>
 
-  <rect x="64" y="54" width="212" height="28" rx="14" fill="#18181f" stroke="#2f2f3b" stroke-width="1"/>
-  <circle cx="82" cy="68" r="4" fill="#22c55e"/>
-  <text x="95" y="72.5" font-family="ui-sans-serif, system-ui, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="11.5" font-weight="600" letter-spacing="1.6" fill="#d4d4dc">FOUNDER &amp; CEO  |  VANCROFT</text>
+  <rect x="52" y="46" width="318" height="28" rx="14" fill="#18181b" stroke="#27272a"/>
+  <circle cx="70" cy="60" r="4" fill="#10b981"/>
+  <text x="84" y="64" fill="#d4d4d8" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="11.5" font-weight="600" letter-spacing="1.4">PRODUCTION SYSTEMS ENGINEERING</text>
 
-  <text x="64" y="138" font-family="ui-sans-serif, system-ui, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="54" font-weight="800" letter-spacing="-1.2" fill="#fafafa">Wasi Khalid</text>
+  <text x="52" y="142" fill="#fafafa" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="60" font-weight="800" letter-spacing="-1.6">Wasi Khalid</text>
 
-  <rect x="64" y="156" width="320" height="3" rx="1.5" fill="url(#accent)"/>
+  <text x="52" y="186" fill="#e4e4e7" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="22" font-weight="500">Turn fragile prototypes into production systems.</text>
 
-  <text x="64" y="190" font-family="ui-sans-serif, system-ui, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="18.5" font-weight="400" fill="#a1a1aa">Local-first AI products, computer vision pipelines &amp; cross-platform desktop software.</text>
+  <text x="52" y="220" fill="#a1a1aa" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="15">Hardening, rebuilding, and shipping MVPs in 30 to 60 days with automated checks,</text>
+  <text x="52" y="242" fill="#a1a1aa" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="15">active monitoring, and zero 3am surprises.</text>
 
-  <g transform="translate(918, 162)">
-    <rect width="218" height="44" rx="10" fill="#14141a" stroke="#2d2d37" stroke-width="1"/>
-    <text x="109" y="27" text-anchor="middle" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="12.5" font-weight="600" fill="#e4e4e7">480+ commits / year</text>
+  <line x1="52" y1="268" x2="730" y2="268" stroke="#27272a"/>
+  <text x="52" y="292" fill="#fafafa" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="12" font-weight="700" letter-spacing="1">VANCROFT</text>
+  <text x="132" y="292" fill="#71717a" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="12">|  Founder &amp; Lead Architect  |  Systems That Ship  |  vancroft.co</text>
+
+  <g opacity="0.95">
+    <rect x="820" y="48" width="328" height="224" rx="12" fill="#0f0f13" stroke="#27272a"/>
+    <circle cx="842" cy="70" r="4" fill="#e11d48"/>
+    <circle cx="856" cy="70" r="4" fill="#f59e0b"/>
+    <circle cx="870" cy="70" r="4" fill="#10b981"/>
+    <text x="890" y="74" fill="#71717a" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="10.5" letter-spacing="1">VANCROFT // STATUS</text>
+    <line x1="820" y1="88" x2="1148" y2="88" stroke="#27272a"/>
+
+    <text x="842" y="118" fill="#71717a" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="10.5" letter-spacing="0.8">ROLE</text>
+    <text x="952" y="118" fill="#fafafa" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="11.5" font-weight="600">Founder &amp; Lead Architect</text>
+
+    <text x="842" y="146" fill="#71717a" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="10.5" letter-spacing="0.8">TEAM</text>
+    <text x="952" y="146" fill="#e4e4e7" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="11.5">4 Engineers (US, UK, EU)</text>
+
+    <text x="842" y="174" fill="#71717a" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="10.5" letter-spacing="0.8">DELIVERY</text>
+    <text x="952" y="174" fill="#e4e4e7" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="11.5">Fixed Price · Weekly Demos</text>
+
+    <text x="842" y="202" fill="#71717a" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="10.5" letter-spacing="0.8">ARCHIVE</text>
+    <text x="952" y="202" fill="#e4e4e7" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="11.5">46+ Production Builds</text>
+
+    <line x1="842" y1="222" x2="1126" y2="222" stroke="#27272a"/>
+    <rect x="842" y="234" width="284" height="24" rx="6" fill="#18181b"/>
+    <circle cx="856" cy="246" r="3.5" fill="#10b981"/>
+    <text x="868" y="250" fill="#a7f3d0" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="10.5" font-weight="600">AVAILABLE · BOOKING LAUNCH SPRINTS</text>
   </g>
 </svg>

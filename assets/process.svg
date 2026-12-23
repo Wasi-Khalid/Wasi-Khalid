@@ -1,0 +1,37 @@
+<svg width="1200" height="148" viewBox="0 0 1200 148" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <rect x="0.5" y="0.5" width="1199" height="147" rx="14" fill="#09090b" stroke="#27272a"/>
+
+  <rect x="20" y="20" width="268" height="108" rx="10" fill="#111115" stroke="#27272a"/>
+  <text x="38" y="48" fill="#e11d48" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="11" font-weight="700" letter-spacing="1.4">01 · REVIEW</text>
+  <text x="270" y="48" text-anchor="end" fill="#71717a" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="10.5">48 HOURS</text>
+  <line x1="38" y1="60" x2="270" y2="60" stroke="#27272a"/>
+  <text x="38" y="84" fill="#e4e4e7" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="13.5" font-weight="600">Find the real blockers</text>
+  <text x="38" y="106" fill="#a1a1aa" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="12">Plain diagnosis before spend.</text>
+
+  <path d="M 294 74 L 308 74 M 303 69 L 308 74 L 303 79" stroke="#52525b" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/>
+
+  <rect x="314" y="20" width="268" height="108" rx="10" fill="#111115" stroke="#27272a"/>
+  <text x="332" y="48" fill="#f59e0b" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="11" font-weight="700" letter-spacing="1.4">02 · PLAN</text>
+  <text x="564" y="48" text-anchor="end" fill="#71717a" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="10.5">FIXED PRICE</text>
+  <line x1="332" y1="60" x2="564" y2="60" stroke="#27272a"/>
+  <text x="332" y="84" fill="#e4e4e7" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="13.5" font-weight="600">Locked scope &amp; timeline</text>
+  <text x="332" y="106" fill="#a1a1aa" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="12">No hourly billing surprises.</text>
+
+  <path d="M 588 74 L 602 74 M 597 69 L 602 74 L 597 79" stroke="#52525b" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/>
+
+  <rect x="608" y="20" width="268" height="108" rx="10" fill="#111115" stroke="#27272a"/>
+  <text x="626" y="48" fill="#38bdf8" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="11" font-weight="700" letter-spacing="1.4">03 · BUILD</text>
+  <text x="858" y="48" text-anchor="end" fill="#71717a" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="10.5">WEEKLY DEMOS</text>
+  <line x1="626" y1="60" x2="858" y2="60" stroke="#27272a"/>
+  <text x="626" y="84" fill="#e4e4e7" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="13.5" font-weight="600">Real working progress</text>
+  <text x="626" y="106" fill="#a1a1aa" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="12">Direct Slack updates weekly.</text>
+
+  <path d="M 882 74 L 896 74 M 891 69 L 896 74 L 891 79" stroke="#52525b" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/>
+
+  <rect x="902" y="20" width="278" height="108" rx="10" fill="#111115" stroke="#27272a"/>
+  <text x="920" y="48" fill="#10b981" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="11" font-weight="700" letter-spacing="1.4">04 · LAUNCH</text>
+  <text x="1162" y="48" text-anchor="end" fill="#71717a" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="10.5">30D SUPPORT</text>
+  <line x1="920" y1="60" x2="1162" y2="60" stroke="#27272a"/>
+  <text x="920" y="84" fill="#e4e4e7" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="13.5" font-weight="600">Live with monitoring</text>
+  <text x="920" y="106" fill="#a1a1aa" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="12">Docs &amp; hands-on post-launch.</text>
+</svg>

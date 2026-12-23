@@ -1,0 +1,23 @@
+<svg width="1200" height="128" viewBox="0 0 1200 128" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <rect x="0.5" y="0.5" width="1199" height="127" rx="14" fill="#09090b" stroke="#27272a"/>
+
+  <line x1="300" y1="24" x2="300" y2="104" stroke="#27272a"/>
+  <line x1="600" y1="24" x2="600" y2="104" stroke="#27272a"/>
+  <line x1="900" y1="24" x2="900" y2="104" stroke="#27272a"/>
+
+  <text x="44" y="56" fill="#fafafa" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="38" font-weight="800" letter-spacing="-1">400+</text>
+  <text x="44" y="80" fill="#e11d48" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="10.5" font-weight="700" letter-spacing="1.4">AI MODELS GOVERNED</text>
+  <text x="44" y="100" fill="#71717a" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="12.5">Same-day Docker rollout</text>
+
+  <text x="344" y="56" fill="#fafafa" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="38" font-weight="800" letter-spacing="-1">&lt;200ms</text>
+  <text x="344" y="80" fill="#10b981" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="10.5" font-weight="700" letter-spacing="1.4">REPLY LATENCY</text>
+  <text x="344" y="100" fill="#71717a" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="12.5">60% fewer manual tickets</text>
+
+  <text x="644" y="56" fill="#fafafa" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="38" font-weight="800" letter-spacing="-1">60%</text>
+  <text x="644" y="80" fill="#f59e0b" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="10.5" font-weight="700" letter-spacing="1.4">FASTER COURSE BUILDS</text>
+  <text x="644" y="100" fill="#71717a" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="12.5">Serving 10,000+ learners</text>
+
+  <text x="944" y="56" fill="#fafafa" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="38" font-weight="800" letter-spacing="-1">46+</text>
+  <text x="944" y="80" fill="#a1a1aa" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="10.5" font-weight="700" letter-spacing="1.4">PRODUCTION BUILDS</text>
+  <text x="944" y="100" fill="#71717a" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="12.5">Shipped in 30 to 60 days</text>
+</svg>
